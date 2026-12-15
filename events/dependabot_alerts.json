@@ -1,6 +1,6 @@
 {
- "detail": "gh: Resource not accessible by integration (HTTP 403)",
- "fetched_at": "2026-12-13T20:56:50+00:00",
+ "detail": "gh: Dependabot alerts are disabled for this repository. (HTTP 403)",
+ "fetched_at": "2026-12-15T00:38:53+00:00",
  "kind": "dependabot_alerts",
  "records": [],
  "repo": "D10Scot/Dispatcharr",
